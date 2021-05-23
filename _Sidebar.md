@@ -1,0 +1,6 @@
+* [Home](https://github.com/DavidDeBels/NotionClient/wiki)
+  * [Installation](https://github.com/DavidDeBels/NotionClient/wiki/Installation)
+  * [Usage](https://github.com/DavidDeBels/NotionClient/wiki/Usage)
+  * [Documentation](https://github.com/DavidDeBels/NotionClient/wiki/Documentation)
+    * [Create a NotionClient](https://github.com/DavidDeBels/NotionClient/wiki/Creating-a-NotionClient)
+    * [Working with Rich Text](https://github.com/DavidDeBels/NotionClient/wiki/Working-with-Rich-Text)
