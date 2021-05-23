@@ -1,5 +1,3 @@
-# Working with Rich Text
-
 Many places in Notion such as text blocks, titles, database text properties, etc use rich text. This is what allows a single text block to contain multiple colors, styling options, mentions to users or pages and even inline equations. Reading and writing rich text is supported in the Notion API but its JSON format is rather complex. Rather than reading or writing a single string, every rich text consists of an array of objects that each represent a piece of text with styling different that what is before and after it.
 
 Let's say for example we have the text that says: "**This** _is_ **rich** _text_". That means we need 4 different parts to represent the rich text object, because "This" is in bold, then "is" is in italics, "rich" is in bold again and "text" back in italics. The same applies for mentions and inline equations, where each mention and equation is also a separate part.
