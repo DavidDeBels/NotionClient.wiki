@@ -1,5 +1,3 @@
-# Creating a NotionClient
-
 Creating a NotionClient is simple, just pass an integration token and you're good to go. 
 
 Swift:
