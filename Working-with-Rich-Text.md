@@ -4,6 +4,7 @@ Let's say for example we have the text that says: "**This** _is_ **rich** _text_
 
 NotionClient tries to simplify this as much as possible by use of the text part objects. There are 3 different objects you can use: NotionRichText, NotionMention and NotionEquation. Each of these has convenience initializers to quickly create these objects for the most common use cases. Just create an array containing any combination of these 3 objects to create a rich text object.
 
+
 ## NotionRichText
 
 The NotionRichText object allows you to quickly create stylized text parts. Of course it is also possible to read or modify these values after the object has been created.
@@ -124,7 +125,8 @@ Objective-C:
 [NotionEquation equationWithExpression:@"\\frac{{ - b \\pm \\sqrt {b^2 - 4ac} }}{{2a}}"];
 ```
 
-## Everything Together
+
+## Combining Everything Together
 
 Blocks or database properties that use rich text expect an array of text parts. Simply build an array with any combination of the above examples to create a rich text object. Below is a complex example that contains text with multiple styling options, links, mentions and equations:
 
