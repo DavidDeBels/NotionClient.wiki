@@ -1,3 +1,9 @@
+## Requirements
+
+- iOS 11 or above
+
+## Installation
+
 NotionClient does not use any external dependencies.
 
 ### Manually
