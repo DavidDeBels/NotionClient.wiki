@@ -49,12 +49,12 @@ Objective-C:
 
 Swift:
 ```swift
-NotionRichText.text("This text is has a orange background, is in bold, italic & underlined", URL: nil, color: .orangeBackground, bold: true, italic: true, underline: true, strikethrough: false, code: false)
+NotionRichText.text("This text has a orange background, is in bold, italic & underlined", URL: nil, color: .orangeBackground, bold: true, italic: true, underline: true, strikethrough: false, code: false)
 ```
 
 Objective-C:
 ```objectivec
-[NotionRichText textWithContent:@"This text is has a green background, is in bold, italic & underlined" URL:nil color:NotionColorGreenBackground bold:YES italic:YES underline:YES strikethrough:NO code:NO];
+[NotionRichText textWithContent:@"This text has a green background, is in bold, italic & underlined" URL:nil color:NotionColorGreenBackground bold:YES italic:YES underline:YES strikethrough:NO code:NO];
 ```
 
 ## NotionMention
@@ -111,7 +111,7 @@ Objective-C:
 
 ## NotionEquation
 
-The NotionEquation object allows you to quickly create an inline equation. Make sure to always properly escape the \.
+The NotionEquation object allows you to quickly create an inline equation. Make sure to always properly escape the \\.
 
 ### Equation
 
